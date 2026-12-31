@@ -26,12 +26,13 @@ Aplikasi **Listen to Ihya Ulumuddin** sudah disiapkan sebagai **PWA (Progressive
 
 1. Hubungkan / kirim kode aplikasi ini ke repositori GitHub Anda (gunakan tombol sinkronisasi GitHub di chat atau `git push` ke branch `main`).
 2. Di GitHub, buka **Settings → Pages**.
-3. Pada bagian **Build and deployment → Source**, pilih **GitHub Actions**.
-4. Workflow `.github/workflows/deploy-github-pages.yml` akan otomatis membangun aplikasi dengan `VITE_BASE_PATH="/<nama-repo>/"` dan menerbitkannya ke:
+3. Pada bagian **Build and deployment → Source**, pilih **GitHub Actions** (pada tahap ini alamat web memang belum muncul sampai workflow selesai berjalan).
+4. Buka tab **Actions** di repositori GitHub Anda → klik workflow **Deploy ke GitHub Pages** → klik **Run workflow** (tombol kanan) jika belum berjalan otomatis, lalu tunggu sampai muncul centang hijau.
+5. Setelah centang hijau muncul, alamat web akan tampil langsung di dalam hasil workflow (kotak **deploy**) dan juga di **Settings → Pages**:
    ```
    https://<username>.github.io/<nama-repo>/
    ```
-5. Jika Anda ingin build manual untuk GitHub Pages dari lokal:
+6. Jika Anda ingin build manual untuk GitHub Pages dari lokal:
    ```bash
    VITE_BASE_PATH="/nama-repo/" npm run build
    ```
