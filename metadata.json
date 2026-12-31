@@ -1,0 +1,6 @@
+{
+  "name": "Ilmu & Keyakinan — Studio Narasi Audio",
+  "description": "Studio pembuatan narasi suara bahasa Indonesia berwibawa untuk materi kajian Islam Ilmu dan Keyakinan (Ihya’ ‘Ulumiddin Jilid 1 karya Imam al-Ghazali).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

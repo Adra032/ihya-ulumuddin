@@ -1,0 +1,148 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-arabic: "Amiri", "Traditional Arabic", "Scheherazade New", serif;
+
+  --color-paper: #F8F5EE;
+  --color-paper-soft: #FCFBF8;
+  --color-parchment: #EFEADF;
+  --color-hairline: #DDD5C7;
+  --color-hairline-strong: #C9BFAE;
+  --color-ink: #1C1917;
+  --color-ink-muted: #57534E;
+  --color-ink-subtle: #78716C;
+  --color-forest: #14532D;
+  --color-forest-hover: #0E3B20;
+  --color-forest-soft: #EBF2EC;
+  --color-forest-text: #14532D;
+  --color-bronze: #78350F;
+  --color-bronze-soft: #F5ECE4;
+  --color-danger: #991B1B;
+  --color-danger-bg: #FEF2F2;
+  --color-danger-border: #FECACA;
+}
+
+/* Comfortable warm Dark Mode palette tailored for late-night reading */
+:root.dark {
+  --color-paper: #141210;
+  --color-paper-soft: #1C1916;
+  --color-parchment: #25211D;
+  --color-hairline: #322C26;
+  --color-hairline-strong: #463E35;
+  --color-ink: #EFEAE1;
+  --color-ink-muted: #BFB6A9;
+  --color-ink-subtle: #968D80;
+  --color-forest: #246A44;
+  --color-forest-hover: #1C5536;
+  --color-forest-soft: #192D21;
+  --color-forest-text: #86D9A5;
+  --color-bronze: #E5A970;
+  --color-bronze-soft: #2D2218;
+  --color-danger: #FCA5A5;
+  --color-danger-bg: #2D1717;
+  --color-danger-border: #5C2626;
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 220ms ease, color 220ms ease;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-forest-text);
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle optical weight boost on dark mode body text for long-form comfort */
+:root.dark p,
+:root.dark span {
+  letter-spacing: 0.005em;
+}
+
+.drop-cap::first-letter {
+  font-family: var(--font-serif);
+  font-size: 3.35rem;
+  font-weight: 600;
+  line-height: 0.85;
+  float: left;
+  margin-right: 0.65rem;
+  margin-top: 0.18rem;
+  color: var(--color-forest-text);
+}
+
+.arabic-block {
+  font-family: var(--font-arabic);
+  font-size: 1.55rem;
+  line-height: 2.25;
+  direction: rtl;
+  text-align: right;
+  unicode-bidi: isolate;
+  color: var(--color-ink);
+  background-color: var(--color-parchment);
+  border: 1px solid var(--color-hairline);
+  border-radius: 0.75rem;
+  padding: 1rem 1.35rem;
+}
+
+.arabic-inline {
+  font-family: var(--font-arabic);
+  font-size: 1.3em;
+  line-height: 1.9;
+  direction: rtl;
+  unicode-bidi: isolate;
+  display: inline;
+  padding: 0 0.18em;
+}
+
+@keyframes footer-marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.footer-marquee-viewport {
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+}
+
+.footer-marquee-track {
+  display: inline-flex;
+  width: max-content;
+  animation: footer-marquee-scroll 38s linear infinite;
+  will-change: transform;
+}
+
+.footer-marquee-viewport:hover .footer-marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-marquee-track {
+    animation: none;
+    white-space: normal;
+  }
+}
+

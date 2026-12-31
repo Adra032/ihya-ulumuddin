@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#1E3F2E"/>
+  <!-- Concentric audio arcs -->
+  <g fill="none" stroke="#C59A5A" stroke-width="14" stroke-linecap="round">
+    <path d="M168 200 A106 106 0 0 1 344 200"/>
+    <path d="M196 218 A72 72 0 0 1 316 218"/>
+    <path d="M224 236 A40 40 0 0 1 288 236"/>
+  </g>
+  <!-- Open classical manuscript book -->
+  <g stroke="#C59A5A" stroke-width="14" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Outer cover -->
+    <path d="M124 252 L124 358 Q192 362 256 392 Q320 362 388 358 L388 252" fill="none"/>
+    <!-- Left page -->
+    <path d="M256 266 Q204 236 146 236 L146 338 Q204 340 256 376 Z" fill="#F4EFE5"/>
+    <!-- Right page -->
+    <path d="M256 266 Q308 236 366 236 L366 338 Q308 340 256 376 Z" fill="#F4EFE5"/>
+    <!-- Spine center line -->
+    <line x1="256" y1="266" x2="256" y2="376"/>
+  </g>
+  <!-- Inner decorative page frame lines -->
+  <g fill="none" stroke="#C59A5A" stroke-width="7" stroke-linejoin="round">
+    <path d="M236 278 Q202 260 166 260 L166 320 Q202 322 236 344 Z"/>
+    <path d="M276 278 Q310 260 346 260 L346 320 Q310 322 276 344 Z"/>
+  </g>
+</svg>
