@@ -370,6 +370,8 @@ export default function App() {
       caches.delete('embedded-audio-cache-v8').catch(() => false),
       caches.delete('embedded-audio-cache-v9').catch(() => false),
       caches.delete('embedded-audio-cache-v10').catch(() => false),
+      caches.delete('embedded-audio-cache-v11').catch(() => false),
+      caches.delete('embedded-audio-cache-v12').catch(() => false),
     ])
       .then(async () => {
         const pdfCache = await caches.open('embedded-pdf-cache-v1');
@@ -383,7 +385,7 @@ export default function App() {
             }
           }
         }
-        const audioCache = await caches.open('embedded-audio-cache-v11');
+        const audioCache = await caches.open('embedded-audio-cache-v13');
         for (const url of audioUrls) {
           if (cancelled) return;
           const existing = await audioCache.match(url);

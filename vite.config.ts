@@ -115,7 +115,7 @@ export default defineConfig(() => {
               urlPattern: /\/assets\/audio\/.*\.mp3$/i,
               handler: 'CacheFirst',
               options: {
-                cacheName: 'embedded-audio-cache-v11',
+                cacheName: 'embedded-audio-cache-v13',
                 rangeRequests: true,
                 expiration: {
                   maxEntries: 96,
